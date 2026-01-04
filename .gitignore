@@ -1,0 +1,15 @@
+# Entorno virtual
+.venv/
+env/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+Datos (Opcional: solo si los archivos son muy pesados >50MB)
+data/raw/*.csv
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
